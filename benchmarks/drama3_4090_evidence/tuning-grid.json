@@ -1,0 +1,878 @@
+{
+  "1": {
+    "rows": 1,
+    "default_us": 34.828,
+    "tuned_us": 21.032,
+    "up": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 16,
+      "num_warps": 2,
+      "num_stages": 4
+    },
+    "down": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 16,
+      "num_warps": 2,
+      "num_stages": 2
+    },
+    "n_valid": 65,
+    "timings": [
+      [
+        37.264,
+        34.832,
+        34.824,
+        34.824
+      ],
+      [
+        21.832,
+        21.472,
+        20.992,
+        20.992
+      ],
+      [
+        21.504,
+        21.024,
+        21.024,
+        21.048
+      ],
+      [
+        21.504,
+        21.032,
+        21.032,
+        21.032
+      ],
+      [
+        21.608,
+        21.608,
+        21.12,
+        21.12
+      ]
+    ],
+    "candidates": [
+      [
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 16,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 16,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 4,
+          "num_stages": 2
+        }
+      ]
+    ]
+  },
+  "2": {
+    "rows": 2,
+    "default_us": 36.978,
+    "tuned_us": 17.636,
+    "up": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 2,
+      "num_stages": 4
+    },
+    "down": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 2
+    },
+    "n_valid": 65,
+    "timings": [
+      [
+        36.978,
+        36.978,
+        36.978,
+        36.978
+      ],
+      [
+        17.636,
+        17.749,
+        17.636,
+        17.636
+      ],
+      [
+        17.636,
+        17.749,
+        17.636,
+        17.636
+      ],
+      [
+        17.749,
+        17.749,
+        17.749,
+        17.749
+      ],
+      [
+        17.863,
+        17.749,
+        17.863,
+        17.749
+      ]
+    ],
+    "candidates": [
+      [
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 4,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 16,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 16,
+          "num_warps": 4,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 1,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ]
+    ]
+  },
+  "4": {
+    "rows": 4,
+    "default_us": 64.853,
+    "tuned_us": 55.352999999999994,
+    "up": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 4,
+      "num_stages": 4
+    },
+    "down": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 2,
+      "num_stages": 2
+    },
+    "n_valid": 65,
+    "timings": [
+      [
+        64.853,
+        64.967,
+        64.853,
+        64.853
+      ],
+      [
+        55.41,
+        55.41,
+        55.296,
+        55.296
+      ],
+      [
+        55.524,
+        55.524,
+        55.524,
+        55.524
+      ],
+      [
+        55.637,
+        55.751,
+        55.637,
+        55.637
+      ],
+      [
+        55.637,
+        55.637,
+        55.637,
+        55.637
+      ]
+    ],
+    "candidates": [
+      [
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 4,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 4,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 16,
+          "num_warps": 4,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 16,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ]
+    ]
+  },
+  "8": {
+    "rows": 8,
+    "default_us": 115.94,
+    "tuned_us": 104.903,
+    "up": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 32,
+      "num_warps": 2,
+      "num_stages": 4
+    },
+    "down": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 32,
+      "num_warps": 2,
+      "num_stages": 2
+    },
+    "n_valid": 65,
+    "timings": [
+      [
+        115.94,
+        115.94,
+        116.053,
+        115.94
+      ],
+      [
+        105.017,
+        104.903,
+        105.017,
+        104.903
+      ],
+      [
+        105.131,
+        105.131,
+        104.903,
+        105.017
+      ],
+      [
+        104.903,
+        104.903,
+        104.903,
+        104.903
+      ],
+      [
+        105.131,
+        105.017,
+        105.131,
+        105.017
+      ]
+    ],
+    "candidates": [
+      [
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 64,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 64,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ]
+    ]
+  },
+  "16": {
+    "rows": 16,
+    "default_us": 187.221,
+    "tuned_us": 172.373,
+    "up": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 2,
+      "num_stages": 4
+    },
+    "down": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 1,
+      "num_stages": 2
+    },
+    "n_valid": 65,
+    "timings": [
+      [
+        187.392,
+        187.164,
+        187.278,
+        187.051
+      ],
+      [
+        172.487,
+        172.373,
+        172.373,
+        172.373
+      ],
+      [
+        172.373,
+        172.373,
+        172.26,
+        172.487
+      ],
+      [
+        172.373,
+        172.373,
+        172.373,
+        172.26
+      ],
+      [
+        172.487,
+        172.373,
+        172.487,
+        172.487
+      ]
+    ],
+    "candidates": [
+      [
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 1,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 1,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 1,
+          "num_stages": 2
+        }
+      ]
+    ]
+  },
+  "32": {
+    "rows": 32,
+    "default_us": 281.941,
+    "tuned_us": 263.339,
+    "up": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 2,
+      "num_stages": 4
+    },
+    "down": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 1,
+      "num_stages": 2
+    },
+    "n_valid": 65,
+    "timings": [
+      [
+        281.941,
+        281.941,
+        281.828,
+        282.055
+      ],
+      [
+        263.282,
+        263.396,
+        263.509,
+        263.396
+      ],
+      [
+        263.509,
+        263.509,
+        263.509,
+        263.396
+      ],
+      [
+        263.282,
+        263.282,
+        263.396,
+        263.396
+      ],
+      [
+        263.623,
+        263.623,
+        263.737,
+        263.623
+      ]
+    ],
+    "candidates": [
+      [
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        },
+        {
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 32,
+          "num_warps": 4,
+          "num_stages": 3
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 1,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 4,
+          "num_warps": 1,
+          "num_stages": 2
+        }
+      ],
+      [
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 2,
+          "num_stages": 4
+        },
+        {
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "BLOCK_SIZE_K": 128,
+          "GROUP_SIZE_M": 1,
+          "num_warps": 4,
+          "num_stages": 2
+        }
+      ]
+    ]
+  }
+}

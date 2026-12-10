@@ -1,0 +1,38 @@
+{
+  "A1_to_B2": {
+    "requests_per_arm": 1088,
+    "pcm_matches": 1088,
+    "percent_change": {
+      "audio_throughput_s_per_s": 3.1813,
+      "rtf_mean": -2.9745,
+      "latency_mean_s": -3.1005,
+      "latency_p95_s": -1.8724,
+      "audio_ttfp_median_s": -2.3004,
+      "audio_ttfp_p95_s": -1.3133,
+      "after_first_payload_mean_s": -6.6634
+    },
+    "wer_change_percentage_points": 0.0,
+    "speaker_similarity_change": 0.0
+  },
+  "A3_to_B3": {
+    "requests_per_arm": 128,
+    "pcm_matches": 128,
+    "percent_change": {
+      "audio_throughput_s_per_s": 9.6208,
+      "rtf_mean": -9.1396,
+      "latency_mean_s": -8.7675,
+      "latency_p95_s": -10.4063,
+      "audio_ttfp_median_s": -6.504,
+      "audio_ttfp_p95_s": -8.0382,
+      "after_first_payload_mean_s": -6.4967
+    },
+    "wer_change_percentage_points": 0.0,
+    "speaker_similarity_change": 0.0
+  },
+  "async_quality_cross_pair": {
+    "requests": 1088,
+    "pcm_matches_with_A1": 1088,
+    "wer_corpus": 0.008624298752407267,
+    "speaker_similarity": 61.871586339438664
+  }
+}

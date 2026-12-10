@@ -1,0 +1,41 @@
+config_cls: Drama3PipelineConfig
+stages:
+  preprocessing:
+    gpu: null
+    total_reserve_bytes: null
+    factory:
+      device: cpu
+      max_concurrency: 1
+      reference_encode_dtype: float32
+      reference_encode_graph_max_seconds: 0
+  tts_engine:
+    gpu: [0, 1]
+    tp_size: 2
+    gpu_memory_fraction: 0.84
+    factory:
+      context_length: 3072
+      max_prompt_rows: 2048
+      max_running_requests: 1
+      max_new_tokens: 1024
+      first_frame_cuda_graphs: true
+      gdn_prefill_cuda_graphs: true
+    engine:
+      max_total_tokens: 3072
+      cuda_graph_backend_prefill: breakable
+      cuda_graph_max_bs_prefill: 1024
+      cuda_graph_max_bs_decode: 1
+      disable_custom_all_reduce: true
+  vocoder:
+    process: vocoder
+    gpu: 1
+    gpu_memory_fraction: 0.16
+    factory:
+      codec_path: DRAMA_3_CHECKPOINT
+      stream_stride: 9
+      stream_followup_stride_ramp: [26]
+      stream_followup_stride: 43
+      window_cuda_graphs: true
+      non_streaming_cuda_graph_max_frames: 0
+      max_stream_batch_size: 1
+      stream_slot_count: 1
+      stream_window_batch_size: 1
